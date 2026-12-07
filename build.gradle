@@ -1,5 +1,5 @@
 buildscript {
-    ext.kotlin_version = '2.4.21'
+    ext.kotlin_version = '2.5.0'
     repositories {
         google()
         mavenCentral()
@@ -27,11 +27,11 @@ buildscript {
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:9.4.1'
-        classpath 'org.jetbrains.kotlin:compose-compiler-gradle-plugin:2.4.21'
+        classpath 'org.jetbrains.kotlin:compose-compiler-gradle-plugin:2.5.0'
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
         // KSP replaces kapt for the Glide annotation processor so the app module
         // can drop 'org.jetbrains.kotlin.android' and use AGP's built-in Kotlin.
-        classpath 'com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:2.3.14'
+        classpath 'com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:2.3.15'
     }
 }
 
